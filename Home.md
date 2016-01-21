@@ -2,8 +2,43 @@
 
 ## Framework and Tool Version used for the Application
 
-- MobileFirst CLI 7.1
-- Charts.js
+### MobileFirst
+-  MobileFirst CLI 7.1
+-  mfp cordova -v 7.1.0.00.20151114-1621
+
+### Cordova
+* Node version: v0.10.36
+* Cordova version: 5.0.0
+* Plugins:
+   com.ibm.mqa, (not in use!)
+   cordoval-plugin-camera,
+   cordova-plugin-file-opener2,
+   cordova-plugin-inappbrowser,
+   cordova-plugin-mfp,
+   cordova-plugin-spinner-dialog,
+   org.apache.cordova.device,
+   org.apache.cordova.dialogs,
+   org.apache.cordova.file,
+   org.apache.cordova.file-transfer,
+   org.apache.cordova.geolocation,
+   org.apache.cordova.globalization,
+   org.apache.cordova.inappbrowser,
+   org.apache.cordova.media,
+   org.apache.cordova.network-information
+
+### Ionic
+* Ionic version: 1.1.0
+* Ionic CLI is out of date: Locally installed version: 1.7.10
+
+### AngularJS 
+* AngularJS v1.4.8
+
+### ngCordova
+* ngCordova v0.1.23-alpha
+
+## Chart.js
+* Chart.js Version: 1.0.2 http://chartjs.org/
+
 
 ## Information sources
 On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
