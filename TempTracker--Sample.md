@@ -9,7 +9,7 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 ***
 ## 2 Additional Information
  
-* Cloundant Database Configurations in 'tempTrackerCloudantConfiguration'
+* Cloudant Database Configurations in 'tempTrackerCloudantConfiguration'
 
 To use the search for option the Clouding database must be configured for this.
 For understanding background you can take a look here:
