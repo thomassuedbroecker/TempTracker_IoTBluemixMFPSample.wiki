@@ -7,7 +7,7 @@ On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
 https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 
 ***
-## 2 Additional Information
+## 2. Additional Information
  
 * Cloudant Database Configurations in 'tempTrackerCloudantConfiguration'
 
