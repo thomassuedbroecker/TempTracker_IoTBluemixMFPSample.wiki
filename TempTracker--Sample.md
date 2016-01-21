@@ -60,6 +60,8 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
 _The needed files are zipped and be divided in **two zip files called [filename].zip and [filename].01**._
 _They must be extracted into plugins and platforms._
 _The file a in the folder tempTrackerToBeExtractedFiles._
+using this command **"zip -r -s 64 platfroms.zip platforms/"**.
+
 * help: http://www-01.ibm.com/support/knowledgecenter/SSFRDS_6.3.0/com.ibm.mqa.uau.doc/mqa630_welcome.html
 
 Plugin Folder for iOS can not fully be uploaded, because of the file size of plugin //tempTracker/plugins/com.ibm.mqa/src/ios/Q4M.framework/Q4M is 120MB.
