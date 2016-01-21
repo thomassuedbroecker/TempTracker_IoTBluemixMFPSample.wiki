@@ -1,5 +1,9 @@
 #TempTracker_IoTBluemixMFPSample wiki!
 
+## Sample Application Information sources
+On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
+https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
+
 ## Framework and Tool Version used for the Application
 
 ### MobileFirst
@@ -39,7 +43,9 @@
 ## Chart.js
 * Chart.js Version: 1.0.2 http://chartjs.org/
 
+## MQA Bluemix (
 
-## Information sources
-On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
-https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
+* help: http://www-01.ibm.com/support/knowledgecenter/SSFRDS_6.3.0/com.ibm.mqa.uau.doc/mqa630_welcome.html
+
+Plugin can not be uploaded, because of the file size of plugin //tempTracker/plugins/com.ibm.mqa/src/ios/Q4M.framework/Q4M is 120MB.
+Platforms can not be uploaded, because of the file size of /tempTracker/platforms/ios/TempTracker/Plugins/com.ibm.mqa/Q4M.framework/Q4M is 120MB.
