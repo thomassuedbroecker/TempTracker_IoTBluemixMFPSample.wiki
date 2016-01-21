@@ -1,4 +1,4 @@
-# Welcome to the TempTracker_IoTBluemixMFPSample wiki!
+#TempTracker_IoTBluemixMFPSample wiki!
 
 ## Framework and Tool Version used for the Application
 
