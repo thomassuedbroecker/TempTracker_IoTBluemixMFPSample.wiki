@@ -1,4 +1,4 @@
-#TempTracker_IoTBluemixMFPSample Wiki!
+#TempTracker a IoT Bluemix MFP Sample!
 
 ***
 
