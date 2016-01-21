@@ -1,4 +1,4 @@
-#TempTracker a IoT Bluemix MFP Sample!
+#TempTracker a IoT, Bluemix and MFP Sample!
 
 ***
 
