@@ -59,5 +59,9 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
 
 * help: http://www-01.ibm.com/support/knowledgecenter/SSFRDS_6.3.0/com.ibm.mqa.uau.doc/mqa630_welcome.html
 
-Plugin can not be uploaded, because of the file size of plugin //tempTracker/plugins/com.ibm.mqa/src/ios/Q4M.framework/Q4M is 120MB.
-Platforms can not be uploaded, because of the file size of /tempTracker/platforms/ios/TempTracker/Plugins/com.ibm.mqa/Q4M.framework/Q4M is 120MB.
+Plugin Folder for iOS can not fully be uploaded, because of the file size of plugin //tempTracker/plugins/com.ibm.mqa/src/ios/Q4M.framework/Q4M is 120MB.
+Platforms  Folder iOS can not fully be uploaded, because of the file size of /tempTracker/platforms/ios/TempTracker/Plugins/com.ibm.mqa/Q4M.framework/Q4M is 120MB.
+
+The needed files are zip and be divided in two zip files call filename.zip and filename.01.
+They must be extracted into plugins and platforms.
+The file a in the folder tempTrackerToBeExtractedFiles
