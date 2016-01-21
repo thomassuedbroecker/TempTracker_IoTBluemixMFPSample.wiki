@@ -6,6 +6,7 @@
 On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
 https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 
+***
 ## 2 Additional Information
  
 * Cloundant Database Configurations in 'tempTrackerCloudantConfiguration'
@@ -14,6 +15,7 @@ To use the search for option the Clouding database must be configured for this.
 For understanding background you can take a look here:
 https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
+***
 ## 3. Framework and Tool Version used for the Application
 
 ### MobileFirst
