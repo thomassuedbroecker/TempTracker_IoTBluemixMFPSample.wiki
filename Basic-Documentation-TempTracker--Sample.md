@@ -16,7 +16,7 @@ For understanding background you can take a look here:
 https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
 ***
-## 3. Framework and Tool Version used for the Application
+## 3. Framework and Tool Versions used for the Mobile Application
 
 ### MobileFirst
 -  MobileFirst CLI 7.1
