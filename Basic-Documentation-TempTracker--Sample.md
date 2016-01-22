@@ -11,7 +11,7 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
  
 * Cloudant Database Configurations in 'tempTrackerCloudantConfiguration'
 
-To use the search for option the Clouding database must be configured for this.
+To use the search as a option for the Clouding database these must be configured like this.
 For understanding background you can take a look here:
 https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
