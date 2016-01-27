@@ -6,6 +6,13 @@
 On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
 https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 
+## 2. Topics to run the sample
+* Connect your Sensor to IoT Cloud
+* Create Bluemix Application and add services
+* Configure the cloudant database
+* Configure the MFPStarter container in Bluemix
+* Setup local MobileFirst Server and upload the App
+
 ***
 ## 2. Additional Information
  
@@ -55,7 +62,7 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
 ## Chart.js
 * Chart.js Version: 1.0.2 http://chartjs.org/
 
-## MQA Bluemix (6.3.0)
+## MQA Bluemix (6.3.0) -> REMOVED IN THIS SAMPLE!!!
 
 _The needed files are zipped and be divided in **two zip files called [filename].zip and [filename].01**._
 _They must be extracted into plugins and platforms._
