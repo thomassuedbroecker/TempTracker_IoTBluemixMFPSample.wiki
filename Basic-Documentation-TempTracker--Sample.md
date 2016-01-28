@@ -6,15 +6,15 @@
 On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
 https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 
-## 2. Topics to run the sample
-* Connect your Sensor to IoT Cloud
-  Posible Information source: 
+## 2. Topics to understand to run the sample
+* How to connect your Sensor to IoT Cloud?
+
   - Connect to the IoT Foundation Registered Service using an iOS Device
   https://developer.ibm.com/recipes/tutorials/connect-a-cc2650-sensortag-to-the-iot-foundations-quickstart/
   -> more or less the same with android
 
-* Create Bluemix Application and add services
-  Posible Information source:
+*  How to create Bluemix Application and add services?
+
   - (Boilerplates) Internet of  Things Foundation Starter
   https://console.ng.bluemix.net/catalog/
   
@@ -25,22 +25,22 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
   Erase all documents in a Cloudant database
   http://flows.nodered.org/flow/7d4b5c1189c8f5df3a1f
 
-* Configure the cloudant database
+* How to configure the cloudant database?
   Posible Information source:
   - Using Search index in node red
   https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
-* Configure the MFPStarter container in Bluemix
-  Posible Information source:
+* How to configure the "MobileFirstStarter" container in Bluemix?
+
    - Getting started with the ibm-mobilefirst-starter image for Bluemix
    https://www.ng.bluemix.net/docs/images/mobilefirst/index.html
 
-* Setup local MobileFirst Server and upload the App
-  Posible Information source:
+* How to setup a local MobileFirst Server and upload the MobileApp ?
    - Get the MFP Developer Commandline Edition
    https://developer.ibm.com/mobilefirstplatform/install/
    - Using CLI to create, build, and manage MobileFirst project artifacts
    https://developer.ibm.com/mobilefirstplatform/documentation/getting-started-6-3/advanced-client-side-development/using-cli-create-build-manage-project-artifacts
+   - Very good source to learn MobileFirst is using http://mfp.help
 
 
 
