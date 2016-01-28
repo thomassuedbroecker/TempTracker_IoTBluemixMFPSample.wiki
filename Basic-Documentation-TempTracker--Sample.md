@@ -72,8 +72,8 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
 
 ### Cordova
 * Node version: v0.10.36
-* Cordova version: 5.0.0
-* Plugins: 
+* Cordova version: 5.0.0 ( https://cordova.apache.org/ )
+** Plugins: 
    - com.ibm.mqa (not longer in use!)
    - cordova-plugin-mfp contains
    -  -> "org.apache.cordova.device"
@@ -91,16 +91,16 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
    - org.apache.cordova.network-information
 
 ### Ionic
-* Ionic version: 1.1.0
-* Ionic CLI is out of date: Locally installed version: 1.7.10
+* Ionic version: 1.1.0 (http://ionic.io/)
+* Ionic CLI: Locally installed version: 1.7.10
 
 ### AngularJS 
-* AngularJS v1.4.8
+* AngularJS v1.4.8 ( https://angularjs.org/ )
 
 ### ngCordova
-* ngCordova v0.1.23-alpha
+* ngCordova v0.1.23-alpha ( http://ngcordova.com/ )
 
 ## Chart.js
-* Chart.js Version: 1.0.2 http://chartjs.org/
+* Chart.js Version: 1.0.2 ( http://chartjs.org/ )
 
 ## MQA Bluemix (6.3.0) -> REMOVED IN THIS SAMPLE!!!
