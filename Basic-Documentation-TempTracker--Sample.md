@@ -8,8 +8,8 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 
 ## 2. Topics to run the sample
 * Connect your Sensor to IoT Cloud
-  Posible Information source:
-  Connect to the IoT Foundation Registered Service using an iOS Device
+  Posible Information source: 
+  - Connect to the IoT Foundation Registered Service using an iOS Device
   https://developer.ibm.com/recipes/tutorials/connect-a-cc2650-sensortag-to-the-iot-foundations-quickstart/
   -> more or less the same with android
 
@@ -26,14 +26,17 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
   http://flows.nodered.org/flow/7d4b5c1189c8f5df3a1f
 
 * Configure the cloudant database
+  Posible Information source:
   - Using Search index in node red
   https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
 * Configure the MFPStarter container in Bluemix
+  Posible Information source:
    - Getting started with the ibm-mobilefirst-starter image for Bluemix
    https://www.ng.bluemix.net/docs/images/mobilefirst/index.html
 
 * Setup local MobileFirst Server and upload the App
+  Posible Information source:
    - Get the MFP Developer Commandline Edition
    https://developer.ibm.com/mobilefirstplatform/install/
    - Using CLI to create, build, and manage MobileFirst project artifacts
