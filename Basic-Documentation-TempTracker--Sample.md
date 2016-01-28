@@ -30,13 +30,13 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
   https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
 * Configure the MFPStarter container in Bluemix
-   Getting started with the ibm-mobilefirst-starter image for Bluemix
+   - Getting started with the ibm-mobilefirst-starter image for Bluemix
    https://www.ng.bluemix.net/docs/images/mobilefirst/index.html
 
 * Setup local MobileFirst Server and upload the App
-   Get the MFP Developer Commandline Edition
+   - Get the MFP Developer Commandline Edition
    https://developer.ibm.com/mobilefirstplatform/install/
-   Using CLI to create, build, and manage MobileFirst project artifacts
+   - Using CLI to create, build, and manage MobileFirst project artifacts
    https://developer.ibm.com/mobilefirstplatform/documentation/getting-started-6-3/advanced-client-side-development/using-cli-create-build-manage-project-artifacts
 
 
