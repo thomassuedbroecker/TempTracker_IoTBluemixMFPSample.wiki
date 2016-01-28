@@ -1,8 +1,16 @@
 #TempTracker a IoT, Bluemix and MFP Sample!
 
-***
+**The Objective**
+  Helping to understand how the integration technical works between:
+  a) Sensor
+  b) IoT Cloud
+  c) Bluemix
+  d) Bluemix Services
+  e) Bluemix Container
+  f) MobileFirst
 
-## 1. Sample Application Information sources
+***
+## 1. TempTracker Sample Application - Information sources
 
 On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
 https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
