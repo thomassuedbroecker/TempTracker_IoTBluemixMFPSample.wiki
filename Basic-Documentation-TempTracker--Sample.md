@@ -3,6 +3,7 @@
 ***
 
 ## 1. Sample Application Information sources
+
 On YouTube: IoT Cloud, Bluemix and MobileFirst ... trying to understand
 https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 
@@ -41,8 +42,6 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
    - Using CLI to create, build, and manage MobileFirst project artifacts
    https://developer.ibm.com/mobilefirstplatform/documentation/getting-started-6-3/advanced-client-side-development/using-cli-create-build-manage-project-artifacts
    - Very good source to learn MobileFirst is using http://mfp.help
-
-
 
 
 ***
