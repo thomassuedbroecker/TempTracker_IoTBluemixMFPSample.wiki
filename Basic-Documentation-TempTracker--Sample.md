@@ -1,8 +1,8 @@
 #TempTracker a IoT, Bluemix and MFP Sample!
 ***
-**The Objective**
+**The Objective of the sample TempTracker**
 
-Helping to understand how the integration technical works between:
+The objective is to help to understand how the integration technical works between:
 
   1. Sensor
   2. IoT Cloud
