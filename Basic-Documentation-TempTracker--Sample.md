@@ -26,7 +26,7 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
   http://flows.nodered.org/flow/7d4b5c1189c8f5df3a1f
 
 * Configure the cloudant database
-  Using Search index in node red
+  - Using Search index in node red
   https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
 * Configure the MFPStarter container in Bluemix
