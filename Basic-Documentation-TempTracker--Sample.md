@@ -74,21 +74,21 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
 * Node version: v0.10.36
 * Cordova version: 5.0.0
 * Plugins: 
-   com.ibm.mqa (not longer in use!)
-   cordova-plugin-mfp contains
-    -> "org.apache.cordova.device"
-    -> "org.apache.cordova.dialogs"
-    -> "org.apache.cordova.geolocation"
-    -> "org.apache.cordova.globalization"
-    -> "org.apache.cordova.inappbrowser"
-    -> "org.apache.cordova.network-information"
-   cordoval-plugin-camera,
-   cordova-plugin-file-opener2,
-   cordova-plugin-spinner-dialog,
-   org.apache.cordova.file,
-   org.apache.cordova.file-transfer,
-   org.apache.cordova.media,
-   org.apache.cordova.network-information
+   - com.ibm.mqa (not longer in use!)
+   - cordova-plugin-mfp contains
+   -  -> "org.apache.cordova.device"
+   -  -> "org.apache.cordova.dialogs"
+   -  -> "org.apache.cordova.geolocation"
+   -  -> "org.apache.cordova.globalization"
+   -  -> "org.apache.cordova.inappbrowser"
+   -  -> "org.apache.cordova.network-information"
+   - cordoval-plugin-camera,
+   - cordova-plugin-file-opener2,
+   - cordova-plugin-spinner-dialog,
+   - org.apache.cordova.file,
+   - org.apache.cordova.file-transfer,
+   - org.apache.cordova.media,
+   - org.apache.cordova.network-information
 
 ### Ionic
 * Ionic version: 1.1.0
