@@ -73,7 +73,7 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
 ### Cordova
 * Node version: v0.10.36
 * Cordova version: 5.0.0 ( https://cordova.apache.org/ )
-** Plugins: 
+* Plugins: 
    - com.ibm.mqa (not longer in use!)
    - cordova-plugin-mfp contains
    -  -> "org.apache.cordova.device"
