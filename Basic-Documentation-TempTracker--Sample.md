@@ -24,7 +24,7 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
   https://developer.ibm.com/recipes/tutorials/connect-a-cc2650-sensortag-to-the-iot-foundations-quickstart/
   -> more or less the same with android
 
-*  How to create **Bluemix Application**, add **services** and using **Node Red**?
+*  How to create **Bluemix Application**, add **services** and use **Node Red**?
 
   - (Boilerplates) Internet of  Things Foundation Starter
   https://console.ng.bluemix.net/catalog/
