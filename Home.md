@@ -1,4 +1,4 @@
-# TempTracker a IoT Bluemix and MFP Sample
+# TempTracker a IoT, Bluemix and MFP Sample
 
 * [Basic Documentation](https://github.com/thomassuedbroecker/TempTracker_IoTBluemixMFPSample/wiki/Basic-Documentation-TempTracker--Sample)
 
