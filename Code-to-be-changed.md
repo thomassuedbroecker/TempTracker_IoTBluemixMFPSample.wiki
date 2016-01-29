@@ -46,7 +46,7 @@
 
 * TempTracker_IoTBluemixMFPSample/tempTracker/www/templates/watsonbrowseroutput.html
 
-   - watsonbrowseroutput.html
+  - watsonbrowseroutput.html
 
     `<a class="item" href="#" onclick="window.open('http://YOUR_BLUEMIXURL/audio', '_system', 'location=no'); return false;">`
      `Get Live Messages`
@@ -66,3 +66,20 @@
 
 
 ### MobileFirst Server Adapter
+
+* TempTracker_IoTBluemixMFPSample/tempTrackerServer/adapters/CloudantAdapter/CloudantAdapter.xml
+
+  - CloudantAdapter.xml
+
+     `<domain>YOUR_BLUEMIX_CLOUDANT_DOMAIN-bluemix.cloudant.com</domain>`
+     `<port>443</port>`
+     `<connectionTimeoutInMilliseconds>30000</connectionTimeoutInMilliseconds>`
+     `<socketTimeoutInMilliseconds>30000</socketTimeoutInMilliseconds>`
+     `<maxConcurrentConnectionsPerNode>4</maxConcurrentConnectionsPerNode>`
+     `<authentication>`
+     `<basic/>`
+     `<serverIdentity>`
+     `<username>YOUR_USERNAME-bluemix</username>`
+     `<password>YOUR_PASSWORD</password>`
+     `</serverIdentity>`
+     `</authentication>`
