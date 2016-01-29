@@ -36,8 +36,8 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
   Erase all documents in a Cloudant database
   http://flows.nodered.org/flow/7d4b5c1189c8f5df3a1f
 
-* How to configure the cloudant database?
-  Posible Information source:
+* How to configure the Cloudant database?
+  Possible Information source:
   - Using Search index in node red
   https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
