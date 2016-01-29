@@ -24,7 +24,7 @@
 
 ## Mobile App Code
 
-# MobileClient
+### MobileFirst Client Config and 
 
 * TempTracker_IoTBluemixMFPSample/tempTracker/config.xml
 
@@ -44,5 +44,25 @@
     `<!-- ++++++++++++++++ -->`
     `<script src="http://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_HTTP_API_KEY&sensor=true"></script>`
 
-# MobileServer
+* TempTracker_IoTBluemixMFPSample/tempTracker/www/templates/watsonbrowseroutput.html
 
+   - watsonbrowseroutput.html
+
+`          <a class="item" href="#" onclick="window.open('http://YOUR_BLUEMIXURL/audio', '_system', 'location=no'); return false;">`
+                `Get Live Messages`
+            `</a>`
+            `<a class="item" href="#" onclick="window.open('http://YOUR_BLUEMIXURL/cloudant', '_system', 'location=no'); return false;">`
+                `Get Sensor Data Server Page`
+            `</a>`
+            `<a class="item" href="#" onclick="window.open('http://YOUR_BLUEMIXURL/map', '_system', 'location=no'); return false;">`
+                `Get Sensor Geo Data Server Page`
+            `</a>`
+            `<a class="item" href="#" onclick="window.open('http://YOUR_MOBILE_FIRST_STARTER_URL:YOUR_MOBILE_FIRST_STARTER_PORT', '_system', 'location=no'); return false;">`
+                `Get to IBM MobileFirstServer`
+            `</a>`
+            `<a class="item" href="#" onclick="window.open('http://YOUR_BLUEMIXURL.mybluemix.net/red', '_system', 'location=no'); return false;">`
+                `Get to IBM Bluemix Node-Red`
+            `</a>`
+
+
+### MobileFirst Server Adapter
