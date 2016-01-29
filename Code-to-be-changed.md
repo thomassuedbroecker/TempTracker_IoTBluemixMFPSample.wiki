@@ -24,7 +24,11 @@
 
 ## Mobile App Code
 
+***
+
 ### MobileFirst Client
+
+***
 
 * FILENAME: TempTracker_IoTBluemixMFPSample/tempTracker/config.xml
 
@@ -64,6 +68,7 @@
       `Get to IBM Bluemix Node-Red`
       `</a>`
 
+***
 
 ### MobileFirst Server
 
