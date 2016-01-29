@@ -4,7 +4,7 @@
 
 ## Node-Red 
 
-* Show Geo WebSite with Sensor Cloudant Data
+* NODE NAME: Show Geo WebSite with Sensor Cloudant Data
 
      `<!-- *****     CHANGES  ***** -->`
      `<!-- Insert YOUR BLUEMIX URL  -->`
@@ -12,7 +12,7 @@
      `<p>Hello this is the Cloudant Sensor Geo Data Site ... </p> <a href="http://YOUR BLUEMIX URL/cloudant">Go to Senosor Data Page</a>`
      `</div>`
 
-* Show Sensor Cloudant Data on WebSite
+* NODE NAME: Show Sensor Cloudant Data on WebSite
 
      `<!-- *****     CHANGES  ***** -->`
      `<!-- Insert YOUR BLUEMIX URL  -->`
@@ -26,7 +26,7 @@
 
 ### MobileFirst Client
 
-* TempTracker_IoTBluemixMFPSample/tempTracker/config.xml
+* FILENAME: TempTracker_IoTBluemixMFPSample/tempTracker/config.xml
 
   - config.xml
 
@@ -35,7 +35,7 @@
      `<preference name="displayName" value="temptracker" />`
      `<preference name="mfpManualInit" value="false" />`
 
-* TempTracker_IoTBluemixMFPSample/tempTracker/**www**/index.html
+* FILENAME: TempTracker_IoTBluemixMFPSample/tempTracker/**www**/index.html
 
   - index.html
 
@@ -44,7 +44,7 @@
     `<!-- ++++++++++++++++ -->`
     `<script src="http://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_HTTP_API_KEY&sensor=true"></script>`
 
-* TempTracker_IoTBluemixMFPSample/tempTracker/www/**templates**/watsonbrowseroutput.html
+* FILENAME: TempTracker_IoTBluemixMFPSample/tempTracker/www/**templates**/watsonbrowseroutput.html
 
   - watsonbrowseroutput.html
 
@@ -67,7 +67,7 @@
 
 ### MobileFirst Server
 
-* TempTracker_IoTBluemixMFPSample/tempTrackerServer/**adapters**/CloudantAdapter/CloudantAdapter.xml
+* FILENAME: TempTracker_IoTBluemixMFPSample/tempTrackerServer/**adapters**/CloudantAdapter/CloudantAdapter.xml
 
   - CloudantAdapter.xml
 
