@@ -1,8 +1,30 @@
 ## Source Folder content description
+***
+### Basic UML Documentation
+
+* _**TempTracker_IoTBluemixMFPSample/tempTrackerDocumentation**_
+
+This folder contains a basic documentation with a UML Model some diagrams.
+
+***
+### Bluemix - Node-Red Implementation
+
+* _**TempTracker_IoTBluemixMFPSample/tempTrackerNodeRedImplemtations**_
+
+This folder contains a the Node-Red implementation.
+The file _ClipboardNodeRed-containsAllNodes.txt_ includes the the whole Node Red implementation you can import to your Node-Red in Bluemix.
+
+The other folders _"templates and functions"_ do contain the "pure" code for some nodes. Just to provide a more readable format for you.
+
+***
+### Bluemix - Coudant configuration
 
 * _**TempTracker_IoTBluemixMFPSample/tempTrackCloudantConfiguration**_
 
 This folder contains the needed code and information to build the search index which will be used by the MobileApp TempTracker to search for Device ID, Status, Date and Temperature.
+
+***
+### MobileFirst Server and  Client App Configuration and Implementation
 
 *  _**TempTracker_IoTBluemixMFPSample/tempTracker**_
 
@@ -15,13 +37,3 @@ In the config.xml you can define to which MobileServer the Client will connect L
 This folder contains a MobileFirst Project with the Local MobileFirst Development Server configuration and adapters.
 Here you first define the configuration in your adapter and later you will upload the adapter to your MobileFirst Server in Bluemix.
 
-* _**TempTracker_IoTBluemixMFPSample/tempTrackerNodeRedImplemtations**_
-
-This folder contains a the Node-Red implementation.
-The file _ClipboardNodeRed-containsAllNodes.txt_ includes the the whole Node Red implementation you can import to your Node-Red in Bluemix.
-
-The other folders _"templates and functions"_ do contain the "pure" code for some nodes. Just to provide a more readable format for you.
-
-* _**TempTracker_IoTBluemixMFPSample/tempTrackerDocumentation**_
-
-This folder contains a basic documentation with a UML Model some diagrams.
