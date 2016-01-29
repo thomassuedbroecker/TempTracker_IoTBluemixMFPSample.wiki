@@ -24,7 +24,7 @@
 
 ## Mobile App Code
 
-### MobileFirst Client Config and 
+### MobileFirst Client
 
 * TempTracker_IoTBluemixMFPSample/tempTracker/config.xml
 
@@ -35,7 +35,7 @@
      `<preference name="displayName" value="temptracker" />`
      `<preference name="mfpManualInit" value="false" />`
 
-* TempTracker_IoTBluemixMFPSample/tempTracker/www/index.html
+* TempTracker_IoTBluemixMFPSample/tempTracker/**www**/index.html
 
   - index.html
 
@@ -44,7 +44,7 @@
     `<!-- ++++++++++++++++ -->`
     `<script src="http://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_HTTP_API_KEY&sensor=true"></script>`
 
-* TempTracker_IoTBluemixMFPSample/tempTracker/www/templates/watsonbrowseroutput.html
+* TempTracker_IoTBluemixMFPSample/tempTracker/www/**templates**/watsonbrowseroutput.html
 
   - watsonbrowseroutput.html
 
@@ -65,9 +65,9 @@
       `</a>`
 
 
-### MobileFirst Server Adapter
+### MobileFirst Server
 
-* TempTracker_IoTBluemixMFPSample/tempTrackerServer/adapters/CloudantAdapter/CloudantAdapter.xml
+* TempTracker_IoTBluemixMFPSample/tempTrackerServer/**adapters**/CloudantAdapter/CloudantAdapter.xml
 
   - CloudantAdapter.xml
 
