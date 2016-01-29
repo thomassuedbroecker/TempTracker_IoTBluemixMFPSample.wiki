@@ -30,7 +30,7 @@ This folder contains the needed code and information to build the search index w
 
 This folder contains a MobileFirst Project with the MobileApp "MobileFirst Client" code, based on MobileFirst Cordova Ionic.
 The App will run on Android and iOS.
-In the config.xml you can define to which MobileServer the Client will connect LOCAL and BULIMIX CONTAINER.
+In the config.xml you can define to which MobileServer the Client will connect LOCAL and BLUEMIX CONTAINER.
 
 * **_TempTracker_IoTBluemixMFPSample/tempTrackerServer_**
 
