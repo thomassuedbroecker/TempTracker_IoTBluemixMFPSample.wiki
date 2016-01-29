@@ -29,3 +29,13 @@
      `<preference name="mfpServerRuntime" value="ACTUAL_RUNTIME" />`
      `<preference name="displayName" value="temptracker" />`
      `<preference name="mfpManualInit" value="false" />`
+
+* TempTracker_IoTBluemixMFPSample/tempTracker/www/index.html
+
+  - index.html
+
+    `<!-- ++++++++++++++++ -->`
+    `<!-- Google Maps Libs -->`
+    `<!-- ++++++++++++++++ -->`
+    `<script src="http://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_HTTP_API_KEY&sensor=true"></script>`
+
