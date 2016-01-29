@@ -4,7 +4,7 @@
 
 * _**TempTracker_IoTBluemixMFPSample/tempTrackerDocumentation**_
 
-This folder contains a basic documentation with a UML Model some diagrams.
+This folder contains a basic documentation with a UML Model including some diagrams.
 
 ***
 ### Bluemix - Node-Red Implementation
