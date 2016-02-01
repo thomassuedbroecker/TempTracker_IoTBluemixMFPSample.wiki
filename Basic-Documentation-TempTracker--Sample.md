@@ -53,9 +53,24 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
    https://developer.ibm.com/mobilefirstplatform/documentation/getting-started-6-3/advanced-client-side-development/using-cli-create-build-manage-project-artifacts
    - Very good source to learn MobileFirst is using http://mfp.help
 
+***
+
+## 4. Environment Prerequisites to use the full TempTracker sample
+
+Here are the prerequisites you need to setup the environment, to run the full "TempTracker" sample.
+
+* Get the TI Sensor and connect to IoT Cloud ( https://developer.ibm.com/recipes/tutorials/connect-a-cc2650-sensortag-to-the-iot-foundations-quickstart/ )
+* Get a Bluemix Account (https://console.ng.bluemix.net)
+* Instantiate IoT Foundation Starter + add Text2Speech service (https://console.ng.bluemix.net/catalog/starters/internet-of-things-foundation-starter/) (https://console.ng.bluemix.net/catalog/services/speech-to-text/)
+* Get a Google Maps JavaScript API Key (https://www.google.com/work/mapsearth/)
+* Instantiate "ibm-mobilefirst-starter Container – Small 1 GB" (https://www.ng.bluemix.net/docs/images/mobilefirst/index.html)
+* Install MobileFirstPlatform CLI on your machine (https://developer.ibm.com/mobilefirstplatform/install/ )
+* Install Android SDK(http://developer.android.com/sdk/installing/index.html)
+* Install a Editor or IDE on your machine (https://atom.io)
+* Install Google Chrome browser to take the advantage of the developer tools (https://developer.chrome.com/devtools)
 
 ***
-## 4. Additional Information
+## 5. Additional Information
  
 * Cloudant Database Configurations in 'tempTrackerCloudantConfiguration'
 
@@ -64,7 +79,7 @@ For understanding background you can take a look here:
 https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
 ***
-## 5. Frameworks and Tool Versions used for the Mobile Application
+## 6. Frameworks and Tool Versions used for the Mobile Application
 
 ### MobileFirst
 -  MobileFirst CLI 7.1
