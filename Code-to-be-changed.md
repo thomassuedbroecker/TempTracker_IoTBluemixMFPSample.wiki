@@ -1,15 +1,5 @@
 # Code to be changed
 
-
-## Cloudant Database Configuration
-
-Cloudant Database Configurations in 'tempTrackerCloudantConfiguration'
-To use the search as a option for the Cloudant database these must be configured like this. For understanding background you can take a look here: https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
-
-Follow this steps:
-
-https://github.com/thomassuedbroecker/TempTracker_IoTBluemixMFPSample/blob/master/tempTrackCloudantConfiguration/search_index_function.txt
-
 ***
 
 ## Node-Red 
@@ -98,3 +88,9 @@ https://github.com/thomassuedbroecker/TempTracker_IoTBluemixMFPSample/blob/maste
      `<password>YOUR_PASSWORD</password>`
      `</serverIdentity>`
      `</authentication>`
+
+## Cloudant Database Configuration
+
+  * Cloudant Database Configurations in 'tempTrackerCloudantConfiguration' To use the search as a option for the Cloudant database these must be configured like this. For understanding background you can take a look here: https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
+
+  * Follow this steps: https://github.com/thomassuedbroecker/TempTracker_IoTBluemixMFPSample/blob/master/tempTrackCloudantConfiguration/search_index_function.txt
