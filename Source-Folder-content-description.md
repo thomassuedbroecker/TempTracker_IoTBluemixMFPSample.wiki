@@ -35,5 +35,5 @@ In the config.xml you can define to which MobileServer the Client will connect L
 * **_TempTracker_IoTBluemixMFPSample/tempTrackerServer_**
 
 This folder contains a MobileFirst Project with the Local MobileFirst Development Server configuration and adapters.
-Here you first define the configuration in your adapter and later you will upload the adapter to your MobileFirst Server in Bluemix.
+Here is the place you define the configuration for your adapter and later you will upload the adapter to your MobileFirst Server in the Container on Bluemix.
 
