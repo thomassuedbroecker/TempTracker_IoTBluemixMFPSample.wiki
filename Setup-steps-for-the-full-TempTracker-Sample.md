@@ -2,14 +2,25 @@
 
 Here are the prerequisites you need to setup the environment, to run the full "TempTracker" sample.
 
+The setup is divided in **two main steps**:
+
+   1. Setting up the **Bluemix application in Chapter 4.1**. The Bluemix application is the important part to get and store the sensor data inside the cloudant database and to integrate the services.
+
+   2. Setting up the **Mobile application based on MobileFirst in Chapter 4.2**. This part is important to have a Mobile application and to use the given data from the sensor on a mobile device, report a problem, take picture ....
+
+Note: Just take a look at the sample UseCases defined in **Chapter 0.**
+Feel free to use the parts separately.
+
 ***
 
 ## 1.1 Bluemix App related
 
    1. Get the TI Sensor and connect to IoT Cloud ( https://developer.ibm.com/recipes/tutorials/connect-a-cc2650-sensortag-to-the-iot-foundations-quickstart/ )
-   2. Get a Bluemix Account (https://console.ng.bluemix.net)
-   3. Instantiate IoT Foundation Starter + add Text2Speech service (https://console.ng.bluemix.net/catalog/starters/internet-of-things-foundation-starter/)
+   2. In case you don't have a real Sensor you can use alternative : https://quickstart.internetofthings.ibmcloud.com/iotsensor/ in the upper left corner is the DeviceID you later must use inside Node-RED for the IoT-Node.
+   3. Get a Bluemix Account (https://console.ng.bluemix.net)
+   4. Instantiate IoT Foundation Starter + add Text2Speech service (https://console.ng.bluemix.net/catalog/starters/internet-of-things-foundation-starter/)
    (https://console.ng.bluemix.net/catalog/services/speech-to-text/)
+
 
 ***
 ## 1.2 Mobile App related
@@ -65,8 +76,10 @@ Here are the prerequisites you need to setup the environment, to run the full "T
 ### 2.1.4 Connect the sensor to the IoT Cloud and check the data with your Bluemix application
 
   1. Get the Sensor and connect to IoT Cloud (https://developer.ibm.com/recipes/tutorials/connect-a-cc2650-sensortag-to-the-iot-foundations-quickstart/)
-  2. Configure the IoT-Node in Node-RED using the given DeviceID
-  3. Check the display of the sensor data on http://YOUR_BLUEMIX_APP_URL/map and in CloudantDB
+   2. In case you don't have a real Sensor you can use alternative : https://quickstart.internetofthings.ibmcloud.com/iotsensor/ in the upper left corner is the DeviceID you later must use inside Node-RED for the IoT-Node.
+   3. Get a Bluemix Account (https://console.ng.bluemix.net)
+   4. Instantiate IoT Foundation Starter + add Text2Speech service (https://console.ng.bluemix.net/catalog/starters/internet-of-things-foundation-starter/)
+   (https://console.ng.bluemix.net/catalog/services/speech-to-text/)
 
 ***
 ## 2.2 Concrete Steps to Setup TempTracker – (all MobileFirst tasks)
