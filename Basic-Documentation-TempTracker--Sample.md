@@ -59,7 +59,7 @@ https://www.youtube.com/playlist?list=PLUte4WEyMEjU83oQIjqOKIPm35q9I1eZd
 
 * How to configure the Cloudant database?
   Possible Information source:
-  - Using Search index in node red
+  - Using Search index in **Node-RED**
   https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-index-configuration-retur.html#answer-248075
 
 * How to configure the **"MobileFirstStarter" container** in Bluemix?
