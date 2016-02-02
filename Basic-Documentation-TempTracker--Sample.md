@@ -1,5 +1,4 @@
 #TempTracker a IoT, Bluemix and MFP Sample!
-***
 
 ***
 ## 0. Introduction to the Topic
@@ -21,6 +20,7 @@ monitored over a mobile application having the backend running on Bluemix.
 The mobile application allows feedback (comments and picture)
 Notifications can be sent via SMS, Twitter, email, voice, etc.
 
+***
 **The Objective of the TempTracker sample**
 
 The objective is to help to understand how the integration technical works between:
