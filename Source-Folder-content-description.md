@@ -11,10 +11,10 @@ This folder contains a basic documentation with a UML Model including some diagr
 
 * _**TempTracker_IoTBluemixMFPSample/tempTrackerNodeRedImplemtations**_
 
-This folder contains a the Node-Red implementation.
-The file _ClipboardNodeRed-containsAllNodes.txt_ includes the the whole Node Red implementation you can import to your Node-Red in Bluemix.
+This folder contains the Node-Red implementation.
+The file _ClipboardNodeRed-containsAllNodes.txt_ includes the the whole **Node-RED** implementation you can import to your Node-Red in Bluemix.
 
-The other folders _"templates and functions"_ do contain the "pure" code for some nodes. Just to provide a more readable format for you.
+The other folders _"templates and functions"_ do contain the "pure" code for some nodes. Just to provide a **more readable** format for you.
 
 ***
 ### Bluemix - Coudant configuration
