@@ -102,6 +102,8 @@ https://developer.ibm.com/answers/questions/208950/node-red-cloudant-search-inde
 ***
 ## 6. Frameworks and Tool Versions used for the Mobile Application
 
+If you want to learn the MobileFirstPlatform usage, a very good option is **[MFP.HELP]( http.//mfp.help).**.
+
 ### MobileFirst
 -  MobileFirst CLI 7.1
 -  mfp cordova -v 7.1.0.00.2015XXXX
