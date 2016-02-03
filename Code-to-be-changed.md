@@ -4,7 +4,7 @@
 
 ## Node-Red 
 
-* NODE NAME: "`**Show Geo WebSite with Sensor Cloudant Data**`"
+* NODE NAME: "_**(Show Geo WebSite with Sensor Cloudant Data)**_"
 
      `<!-- *****     CHANGES  ***** -->`
      `<!-- Insert YOUR BLUEMIX URL  -->`
@@ -12,7 +12,7 @@
      `<p>Hello this is the Cloudant Sensor Geo Data Site ... </p> <a href="http://YOUR BLUEMIX URL/cloudant">Go to Senosor Data Page</a>`
      `</div>`
 
-* NODE NAME: "_**Show Sensor Cloudant Data on WebSite**_"
+* NODE NAME: "_**(Show Sensor Cloudant Data on WebSite)**_"
 
      `<!-- *****     CHANGES  ***** -->`
      `<!-- Insert YOUR BLUEMIX URL  -->`
