@@ -2,7 +2,7 @@
 
 ***
 
-## Node-Red 
+## Node-RED 
 
 * NODE NAME: "_**(Show Geo WebSite with Sensor Cloudant Data)**_"
 
