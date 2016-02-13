@@ -68,6 +68,18 @@
       `Get to IBM Bluemix Node-Red`
       `</a>`
 
+* FILENAME: TempTracker_IoTBluemixMFPSample/tempTracker/www/**js**/ctrl-realtime-data-output.js
+   
+    ' // **********************************
+     //       CONNECT TO SOCKET
+     // **********************************
+     .state('realtime', {
+      url: '/realtime',
+      cache: false,
+      controller: 'RealtimeOutputCtrl',
+      templateUrl: 'templates/detailsrealtimecloudant.html'
+     }) '
+
 ***
 
 ### MobileFirst Server
