@@ -70,15 +70,8 @@
 
 * FILENAME: TempTracker_IoTBluemixMFPSample/tempTracker/www/**js**/ctrl-realtime-data-output.js
    
-    ' // **********************************
-     //       CONNECT TO SOCKET
-     // **********************************
-     .state('realtime', {
-      url: '/realtime',
-      cache: false,
-      controller: 'RealtimeOutputCtrl',
-      templateUrl: 'templates/detailsrealtimecloudant.html'
-     }) '
+      '// YOUR_BLUEMIX_URL
+       var socketaddy = "ws://YOUR_BLUEMIX_URL/ws/realtime";'
 
 ***
 
