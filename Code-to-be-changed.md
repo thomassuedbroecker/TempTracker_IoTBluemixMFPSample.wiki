@@ -70,8 +70,10 @@
 
 * FILENAME: TempTracker_IoTBluemixMFPSample/tempTracker/www/**js**/ctrl-realtime-data-output.js
    
-      '// YOUR_BLUEMIX_URL
-       var socketaddy = "ws://YOUR_BLUEMIX_URL/ws/realtime";'
+  - ctrl-realtime-data-output.js
+
+      '// YOUR_BLUEMIX_URL'
+      'var socketaddy = "ws://YOUR_BLUEMIX_URL/ws/realtime";'
 
 ***
 
