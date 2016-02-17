@@ -126,8 +126,7 @@ Also the topics Ionic, Cordova ... are covered there.
    - cordova-plugin-spinner-dialog,
    - org.apache.cordova.file,
    - org.apache.cordova.file-transfer,
-   - org.apache.cordova.media,
-   - org.apache.cordova.network-information
+   - org.apache.cordova.media
 
 ### Ionic
 * Ionic version: 1.1.0 (http://ionic.io/)
